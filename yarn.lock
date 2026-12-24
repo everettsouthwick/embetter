@@ -303,10 +303,10 @@ cacheable@^2.6.0:
     keyv "^5.6.0"
     qified "^0.13.2"
 
-chardet@^2.2.0:
-  version "2.2.0"
-  resolved "https://registry.yarnpkg.com/chardet/-/chardet-2.2.0.tgz#005d664f2cbd4961888d2e2c32c5a69e59d8eec4"
-  integrity sha512-rddelWYNPRrXq6PtNEN2S3f6t9ILzvqaN5pVgi4kqt9jHQaXIial9PznB5iSPVlQSLNaaH22ItWz3EJtQ10+OA==
+chardet@^2.2.1:
+  version "2.2.1"
+  resolved "https://registry.yarnpkg.com/chardet/-/chardet-2.2.1.tgz#1d8f8a858ad124a0d42828002903993898c19201"
+  integrity sha512-ItKNBi/dUYcWB6Ys3btYdzcHppP95pi73S10dz3IZeDiGb4Y/Lld1ZcUX0zDCRuSSvbCKc93hnll0KVv331zGA==
 
 cheerio-select@^2.1.0:
   version "2.1.0"
@@ -757,11 +757,11 @@ nth-check@^2.0.1:
     boolbase "^1.0.0"
 
 open-graph-scraper@^6.2.1:
-  version "6.14.0"
-  resolved "https://registry.yarnpkg.com/open-graph-scraper/-/open-graph-scraper-6.14.0.tgz#23f18bc078ec46ffc667cb036b769da4bc3887e4"
-  integrity sha512-T9IIzx9zDAxEiRNh74Bu5+4WUYhDUs0jj438TkBYonMIRIABPf8ukoHsRlWdScdt73srGXHeeB3Alzk11AqELA==
+  version "6.14.2"
+  resolved "https://registry.yarnpkg.com/open-graph-scraper/-/open-graph-scraper-6.14.2.tgz#b39927ce1f5b26d0bd5481d570e2a23f497ea744"
+  integrity sha512-IaQ8DJ33ti3Nn1Vc4kbspvIh4mww2LgsS40PL+3icBCgoXYZrKRYSH0rMbCWy4GeMvjbz6RvtrrnFeTDR5EngA==
   dependencies:
-    chardet "^2.2.0"
+    chardet "^2.2.1"
     cheerio "^1.2.0"
     iconv-lite "^0.7.3"
     undici "^8.14.1"
